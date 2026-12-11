@@ -1,0 +1,8 @@
+,value
+durations that are a multiple of 5 days,0.9779133802576447
+season_start on the dominant 5-day phase,0.93704484149631
+season_end on the dominant 5-day phase,0.9385276887581642
+"minimum duration (days), all crops",55.0
+crops whose minimum duration is exactly that value,1.0
+seasons at exactly the minimum,0.03518103906619645
+SUGARCANE seasons < 180 days (real crop is 12–18 months),0.7820288688251193

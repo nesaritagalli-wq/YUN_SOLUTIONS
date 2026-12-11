@@ -1,0 +1,9 @@
+,value
+consecutive season pairs,698015.0
+overlap (gap < 0),0.0
+touching (gap == 0),0.004800756430735729
+gap 1–29 days (violates AMED <30-day merge),0.1050278289148514
+gap 30–60 days,0.15439209759102598
+gap 61–180 days,0.3603848054841228
+gap > 180 days,0.37539451157926407
+median gap (days),130.0

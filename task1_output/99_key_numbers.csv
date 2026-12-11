@@ -1,0 +1,25 @@
+,value
+Fields / field-seasons analysed,"122,029 / 820,044"
+Median field size (ha),0.202
+Fields < 0.15 ha / < 0.20 ha,36.4% / 49.6%
+Fields narrower than 20 m (min rect. width),6.6%
+Fields with ZERO S2 pixels after AMED −10 m buffer,25.2%
+  … of fields < 0.15 ha,58.3%
+Fields with ZERO S2 pixels after −5 m buffer,0.8%
+Fields with ZERO S2 pixel centres at all (no buffer),0.0%
+Median ALU image age vs mid-2026 (years),3.5
+SUGARCANE share of seasons (crop_1),42.4%
+UNKNOWN_CROP share of seasons,29.8%
+Seasons whose crop_1 is NOT in AMED's 12 crops,38.9%
+SUGARCANE seasons > 365 d / > 400 d,2.2% / 1.7%
+Consecutive season pairs overlapping,0.0%
+"Minimum season length, every crop (hidden filter)",55 days
+Season durations on 5-day grid,97.8%
+Active fields per month in 2023 vs 2021–22 (data hole),5.2% vs 50.3%
+SUGARCANE seasons < 180 d (fragmentation),78.2%
+Consecutive season pairs with 1–29 d gap (should be merged),10.5%
+Seasons with conf_1 < 0.5,35.2%
+Seasons with top-1/top-2 margin < 0.1,16.2%
+Seasons with a new_crop value,20.2%
+Non-AMED crop_1 labels that match new_crop,100.0% (min over the 6 extra crops)
+UNKNOWN_CROP share: west (shard 000) vs east (shard 008),13.5% vs 32.8%

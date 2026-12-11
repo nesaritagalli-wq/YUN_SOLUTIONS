@@ -1,0 +1,11 @@
+,count
+duplicate field_id in geojson,0
+field_id in >1 shard,0
+season rows whose field_id is not in geojson,0
+fields with zero season rows,0
+exact duplicate season rows,0
+season_end < season_start,0
+season_end == season_start,0
+null crop_1,0
+invalid geometries,0
+empty geometries,0
